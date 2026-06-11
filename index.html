@@ -4,10 +4,44 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Intro to JavaScript</title>
+    <style>
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+    </style>
   </head>
   <body>
-    <h1>JavaScript Intro</h1>
+    <header>
+      <h2 class="logo">JavaScript</h2>
+      <h3 id="welcomeMsg"></h3>
+    </header>
+    <section id="root">
+      <h3>Introductions</h3>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi sequi
+        necessitatibus mollitia quaerat. Veritatis, unde! Minus, animi quia!
+        Deserunt, expedita?
+      </p>
+    </section>
+    <section id="game">
+      <input type="text" id="username" placeholder="Type your username" />
+      <button id="user" onclick="signUp()">Signup</button>
+      <br />
+      <input type="number" name="num" id="num" />
+      <button id="counter">Change value</button>
 
-    <script src="script-2.js"></script>
+      <div>
+        <input type="number" id="value1" />
+        <span style="font-weight: bold">+</span>
+        <input type="number" id="value2" />
+        <span style="font-weight: bold">=</span>
+        <button onclick="solver()">Solve</button>
+        <span id="answer" style="font-weight: bold"></span>
+      </div>
+    </section>
+
+    <script src="main.js"></script>
   </body>
 </html>
